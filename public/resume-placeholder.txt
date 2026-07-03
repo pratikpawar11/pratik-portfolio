@@ -1,0 +1,2 @@
+Replace this folder's resume.pdf with your actual resume.
+The Hero section's "Download Resume" button links to /resume.pdf.
