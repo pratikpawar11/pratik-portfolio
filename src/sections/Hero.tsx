@@ -8,9 +8,11 @@ import GlowCard from "@/components/GlowCard";
 import ComingSoonBadge from "@/components/ComingSoonBadge";
 import NetworkMap from "@/components/NetworkMap";
 import profilePhoto from "@/assets/images/profile.jpg";
+import useIsMobile from "@/hooks/useIsMobile";
 
 export default function Hero() {
   const typed = useTypingEffect(TYPING_ROLES);
+  const isMobile = useIsMobile();
 
   return (
     <section
@@ -18,7 +20,7 @@ export default function Hero() {
       className="relative flex min-h-screen items-center overflow-hidden pt-28 pb-16"
     >
       <div className="grid-backdrop absolute inset-0 bg-grid opacity-60" />
-      {/* <ParticlesBackground /> */}
+      {!isMobile && <ParticlesBackground />}
       <div className="absolute inset-0 bg-radial-fade" />
 
       <div className="section-shell relative z-10 grid grid-cols-1 items-center gap-14 py-0 lg:grid-cols-[1.05fr_0.95fr]">
@@ -135,7 +137,7 @@ export default function Hero() {
 
             <div className="relative mt-4 h-28 overflow-hidden rounded-xl border border-white/5 bg-black/20">
               <div className="absolute inset-0 grid-backdrop bg-grid opacity-20" />
-              <NetworkMap />
+              {!isMobile && <NetworkMap />}
             </div>
           </GlowCard>
         </motion.div>
