@@ -18,7 +18,7 @@ export default function Hero() {
       className="relative flex min-h-screen items-center overflow-hidden pt-28 pb-16"
     >
       <div className="grid-backdrop absolute inset-0 bg-grid opacity-60" />
-      <ParticlesBackground />
+      {/* <ParticlesBackground /> */}
       <div className="absolute inset-0 bg-radial-fade" />
 
       <div className="section-shell relative z-10 grid grid-cols-1 items-center gap-14 py-0 lg:grid-cols-[1.05fr_0.95fr]">
